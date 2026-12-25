@@ -47,7 +47,7 @@ namespace LwfEyeDrops
     {
         internal const string PluginGuid = "kiyonakanata.lwfeyedrops";
         internal const string PluginName = "LWF Eye Drops";
-        internal const string PluginVersion = "1.1.0";
+        internal const string PluginVersion = "1.1.1";
 
         internal static ManualLogSource Log;
         internal static ConfigEntry<bool> Enabled;

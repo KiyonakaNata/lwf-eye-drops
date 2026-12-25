@@ -17,7 +17,7 @@
 ## 契約の絵
 
 - コイントスの絵に、当たる候補の使い魔2体を描く
-- 偽社員証の絵に、当たる候補の使い魔3体を描く
+- 偽社員証の絵に、当たる候補の使い魔4体を描く
 
 （画像: pacts.png）
 
@@ -32,4 +32,4 @@
 
 詳しい説明: [GitHub](https://github.com/KiyonakaNata/lwf-eye-drops)
 
-Lazy Witch's Factory **ver 0.31.2** で動作確認。非公式のMOD、公式のサポート対象外
+Lazy Witch's Factory **ver 0.34.1** で動作確認。非公式のMOD、公式のサポート対象外

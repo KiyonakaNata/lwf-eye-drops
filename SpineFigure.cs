@@ -33,6 +33,8 @@ namespace LwfEyeDrops
             public float[] UVs;
             public int[] Triangles;
             public Color Color;       // 乗算済み
+            public string Slot;       // スロットの名前（体のどの部分かを知りたい側が使う。例 f_head）
+            public string Attachment; // 貼ってある絵の名前
         }
 
         // 1ポーズぶんの描くもの。範囲は Spine のワールド座標（上向き）
@@ -52,6 +54,10 @@ namespace LwfEyeDrops
             { FamType.Smelter, "Assets/Prefab/Fams/SmelterPivotPreview.prefab" },
             { FamType.Farmer, "Assets/Prefab/Fams/Previews/AlraunePivotPreview.prefab" },
             { FamType.Transporter, "Assets/Prefab/Fams/RavenPivotPreview.prefab" },
+            // ウィッチは 2026-11-20 に足した。FamMaster は Run の場面でしか作られないので、ゲームを起動して
+            // Run に入る前（執務室）はこの写しだけが頼り。抜けていたウィッチは、業務日誌でちびキャラが出ず顔アイコンに戻っていた
+            { FamType.Summoner, "Assets/Prefab/Fams/Previews/WitchPivotPreview.prefab" },
+            { FamType.Caretaker, "Assets/Prefab/Fams/Previews/CaretakerPivotPreview.prefab" },
         };
 
         private static readonly Dictionary<FamType, SkeletonData> Loaded = new Dictionary<FamType, SkeletonData>();
@@ -214,7 +220,8 @@ namespace LwfEyeDrops
                             // 乗算済みの描き方では、加算はアルファを 0 にして表す
                             float a = slot.Data.BlendMode == BlendMode.Additive ? 0 : c.a;
                             var vc = pma ? new Color(c.r * c.a, c.g * c.a, c.b * c.a, a) : new Color(c.r, c.g, c.b, a);
-                            result.Add(new Batch { Material = Unlit(tex, pma), Vertices = verts, UVs = uvs, Triangles = tris, Color = vc });
+                            result.Add(new Batch { Material = Unlit(tex, pma), Vertices = verts, UVs = uvs, Triangles = tris, Color = vc,
+                                Slot = slot.Data.Name, Attachment = att.Name });
                         }
                     }
                 }

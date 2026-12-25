@@ -6,7 +6,7 @@
 // 差し替えの仕組み（読み込み後に PactProperty.Sprite を替える）は PactArt.cs。
 //
 // -- 本体の仕様（2026-11-10 に 0.31.1 の逆コンパイル・0.31.2 の実機で確認）-------------
-// - スポンサーは3体＋ゲヘナで、この契約はベルフェゴールのものなので候補はふつう2体（ベルゼブブは未実装）
+// - スポンサーは3体＋ゲヘナで、この契約はベルフェゴールのものなので候補はふつう2体
 // - 元の絵の2人は、会話シーンの立ち絵（Resources/ingameadventure/texture/character/pic_fam_*。Utage の
 //   DicingTextures）の「missing」の表情を切り出したもの。サラマンダーは 0.195 倍、ゴブリンは 0.18 倍
 //   （元の絵と立ち絵を突き合わせて求めた）
@@ -14,11 +14,11 @@
 //
 // -- 何をするか --------------------------------------------------------
 // 1. 候補の2人の立ち絵を、元の絵と同じ大きさ・位置で描く（左＝1人目・右＝2人目）
-//    - 大きさ: サラマンダーとゴブリンは元の倍率。ほかは目の間隔が元の2人と同じになる倍率（レイヴンは顔が
+//    - 大きさ: サラマンダーとゴブリンは元の倍率。ほかは目の間隔が元の2人と同じになる倍率（レイヴンと給仕フェアリーは顔が
 //      斜めで目の間隔が使えないので目測）
 //    - 位置: 頭の中心と目の高さを、元の絵のその枠の人物にそろえる（目の中点で合わせるとレイヴンとゴブリンが
 //      横にずれて見えた）
-//    - 表情: missing。無いキャラは近いもの（スライム guruguru・アルラウネ charmed・レイヴン uee）
+//    - 表情: missing。無いキャラは近いもの（スライム guruguru・アルラウネ charmed・レイヴン uee・給仕フェアリー scream）
 //    - 人物は中身の下端で切る（元の絵も胸の下で切っている）
 // 2. コインは元の絵から切り抜いて上に重ねる
 // 候補が2人でないときは元の絵のまま。
@@ -65,6 +65,7 @@ namespace LwfEyeDrops
             { FamType.Smelter,     new Figure { Asset = "pic_fam_Slime",      Expression = "guruguru", EyeX = 1715, EyeY = 2040, HeadDx = 8,   Scale = EyeSpanTarget / 290f } },
             { FamType.Farmer,      new Figure { Asset = "pic_fam_Alraune",    Expression = "charmed",  EyeX = 1699, EyeY = 2060, HeadDx = 17,  Scale = EyeSpanTarget / 290f } },
             { FamType.Transporter, new Figure { Asset = "pic_fam_Raven",      Expression = "uee",      EyeX = 1571, EyeY = 2060, HeadDx = -55, Scale = 0.19f } },
+            { FamType.Caretaker,   new Figure { Asset = "pic_fam_fairy",      Expression = "scream",   EyeX = 1771, EyeY = 2018, HeadDx = -10, Scale = 0.195f } },
         };
 
         // 元の絵の左の枠（サラマンダー: 0.195 倍・立ち絵の原点が (-224,-136)）と右の枠（ゴブリン: 0.18 倍・(51,-155)）
@@ -181,7 +182,7 @@ namespace LwfEyeDrops
         }
 
 #if DEV
-        // 開発用: 起動後に全20組（左右の順も別）を BepInEx/cache/coin_toss/ に書き出す
+        // 開発用: 起動後に全30組（左右の順も別）を BepInEx/cache/coin_toss/ に書き出す
         internal static System.Collections.IEnumerator DumpAll()
         {
             var fams = new List<FamType>(Figures.Keys);

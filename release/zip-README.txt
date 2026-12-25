@@ -30,7 +30,7 @@ MOD管理ソフトを使うなら Thunderstore から
 モモコ → 瞬き・半眼のときの影や縦線を消す
 採掘ゴブリン・鍛冶師サラマンダー → 瞬きのときの縦線を消す
 コイントス → 絵に、当たる候補の使い魔2体を描く
-偽社員証 → 絵に、当たる候補の使い魔3体を描く
+偽社員証 → 絵に、当たる候補の使い魔4体を描く
 
 キャラクター・契約ごとの切り替えは BepInEx/config/kiyonakanata.lwfeyedrops.cfg
 変更はゲームの再起動後に反映
@@ -44,7 +44,7 @@ BepInEx/plugins/LwfEyeDrops.dll を消す
 
 ────────────────────────────────
 
-Lazy Witch's Factory ver 0.31.2 / BepInEx 5.4.23.5 で確認
+Lazy Witch's Factory ver 0.34.1 / BepInEx 5.4.23.5 で確認
 非公式のMOD、公式のサポート対象外
 
 説明は GitHub
@@ -77,7 +77,7 @@ Features
 Momoko → no shadows or vertical streaks above the eyelashes while blinking or with half-closed eyes
 Mining Goblin, Blacksmith Salamander → no shadows or vertical streaks above the eyes while blinking
 Coin Toss → the art shows the two familiars it can give
-Fake Employee ID → the art shows the three familiars it can give
+Fake Employee ID → the art shows the four familiars it can give
 
 Pick characters and pacts in BepInEx/config/kiyonakanata.lwfeyedrops.cfg
 Changes apply after restarting the game
@@ -87,7 +87,7 @@ Remove
 Delete BepInEx/plugins/LwfEyeDrops.dll
 Delete BepInEx/config/kiyonakanata.lwfeyedrops.cfg to drop the settings
 
-Tested with Lazy Witch's Factory ver 0.31.2 / BepInEx 5.4.23.5
+Tested with Lazy Witch's Factory ver 0.34.1 / BepInEx 5.4.23.5
 Unofficial mod, not supported by the developer
 
      https://github.com/KiyonakaNata/lwf-eye-drops

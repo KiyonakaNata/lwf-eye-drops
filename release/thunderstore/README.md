@@ -18,7 +18,7 @@ Wash out the visual snags and bring **Lazy Witch's Factory** into focus.
 ## Pact Art
 
 - Coin Toss art shows the two familiars it can give
-- Fake Employee ID art shows the three familiars it can give
+- Fake Employee ID art shows the four familiars it can give
 
 ![Pact Art](https://raw.githubusercontent.com/KiyonakaNata/lwf-eye-drops/main/img/pacts.png)
 
@@ -33,4 +33,4 @@ Wash out the visual snags and bring **Lazy Witch's Factory** into focus.
 
 Full documentation: [GitHub](https://github.com/KiyonakaNata/lwf-eye-drops).
 
-Tested on Lazy Witch's Factory **ver 0.31.2**. Unofficial mod, not supported by the developer.
+Tested on Lazy Witch's Factory **ver 0.34.1**. Unofficial mod, not supported by the developer.

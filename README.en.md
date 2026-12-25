@@ -29,7 +29,7 @@ Wash out the visual snags and bring **Lazy Witch's Factory** into focus
 ![Pact Art](img/pacts.png)
 
 - Coin Toss art shows the two familiars it can give
-- Fake Employee ID art shows the three familiars it can give
+- Fake Employee ID art shows the four familiars it can give
 
 ---
 
@@ -95,7 +95,7 @@ Changes apply after restarting the game
 
 | | |
 |---|---|
-| Lazy Witch's Factory | Tested on **ver 0.31.2** |
+| Lazy Witch's Factory | Tested on **ver 0.34.1** |
 | BepInEx | Tested on **5.4.23.5** (any 5.4.x should work) |
 
 If a game update breaks this mod, that is the end of its life — remove it.
